@@ -17,5 +17,6 @@ S = "${WORKDIR}/git"
 inherit cmake pkgconfig openwrt-services openwrt
 
 TARGET_CFLAGS_append = " -Wno-error=array-bounds"
+TARGET_CFLAGS_append = "-Wno-address-of-packed-member"
 
 FILES_${PN}  += "${libdir}/*"
