@@ -7,7 +7,6 @@ FILESEXTRAPATHS_prepend := "${THISDIR}/${PN}:"
 SRC_URI += " \
     file://100-daemonize_fix.patch \
     file://110-wolfssl-compile-fix.patch \
-    file://300-noscan.patch \
     file://320-optional_rfkill.patch \
     file://330-nl80211_fix_set_freq.patch \
     file://350-nl80211_del_beacon_bss.patch \
