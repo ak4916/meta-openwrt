@@ -16,7 +16,7 @@ SRC_URI = "\
 	  file://0001-resolv.conf.auto-Use-run-instead-of-tmp.patch \
           "
 
-SRCREV_netifd = "753c351bc729967a691d99e27693be5aec334028"
+SRCREV_netifd = "42c48866f1c1fce068f41536baa8dd2e80fc08d7"
 
 S = "${WORKDIR}/git"
 
